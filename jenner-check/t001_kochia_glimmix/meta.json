@@ -1,0 +1,8 @@
+{
+  "bundle": "t001_kochia_glimmix",
+  "source_file": "SAS codes/kochia.sas",
+  "source_blob_sha": "da241bd2aa781d999d62c89140d1e8ef315531ca",
+  "source_commit": "87e889f7e76636316c76a83e8b4632327d0ffb2c",
+  "tier": "real_data",
+  "notes": "Kochia weed-control efficacy across six rating timepoints (DAPRE/DAPOST). Self-contained inline DATALINES; ran unmodified. Each block: DATA + PROC PRINT + PROC GLIMMIX (mixed model, random rep intercept) + LSMEANS. Only autoexec adds options obs=100;."
+}

@@ -1,0 +1,8 @@
+{
+  "bundle": "t002_yield_glimmix",
+  "source_file": "Yield/Yield.sas",
+  "source_blob_sha": "68dabfe586bfeaa709b0a3966cd2df5b278f7b08",
+  "source_commit": "87e889f7e76636316c76a83e8b4632327d0ffb2c",
+  "tier": "real_data",
+  "notes": "Soybean yield by treatment, randomized complete block (rep). Self-contained inline DATALINES; ran unmodified. PROC GLIMMIX mixed model + LSMEANS, then a second GLIMMIX with five LSMESTIMATE PRE-vs-POST contrasts. Only autoexec adds options obs=100;."
+}

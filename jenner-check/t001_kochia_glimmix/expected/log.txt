@@ -1,0 +1,100 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA kochia39
+
+NOTE: Processing inline DATALINES (27 lines)
+
+NOTE: Read 27 rows from DATALINES.
+NOTE: Wrote kochia39 (27 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=kochia39
+
+NOTE: PROC PRINT completed: 27 observations printed, 3 variables
+NOTE: PROC GLIMMIX data=kochia39
+
+NOTE: Using Python wrapper for PROC GLIMMIX
+NOTE: PROC GLIMMIX results written to: ./ods_output/glimmix_normal.spec.json
+NOTE: DATA kochia52
+
+NOTE: Processing inline DATALINES (27 lines)
+
+NOTE: Read 27 rows from DATALINES.
+NOTE: Wrote kochia52 (27 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=kochia52
+
+NOTE: PROC PRINT completed: 27 observations printed, 3 variables
+NOTE: PROC GLIMMIX data=kochia52
+
+NOTE: Using Python wrapper for PROC GLIMMIX
+NOTE: PROC GLIMMIX results written to: ./ods_output/glimmix_normal.spec.json
+NOTE: DATA kochia70
+
+NOTE: Processing inline DATALINES (27 lines)
+
+NOTE: Read 27 rows from DATALINES.
+NOTE: Wrote kochia70 (27 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=kochia70
+
+NOTE: PROC PRINT completed: 27 observations printed, 3 variables
+NOTE: PROC GLIMMIX data=kochia70
+
+NOTE: Using Python wrapper for PROC GLIMMIX
+NOTE: PROC GLIMMIX results written to: ./ods_output/glimmix_normal.spec.json
+NOTE: DATA kochia11
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote kochia11 (15 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=kochia11
+
+NOTE: PROC PRINT completed: 15 observations printed, 3 variables
+NOTE: PROC GLIMMIX data=kochia11
+
+NOTE: Using Python wrapper for PROC GLIMMIX
+NOTE: PROC GLIMMIX results written to: ./ods_output/glimmix_normal.spec.json
+NOTE: DATA kochia22
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote kochia22 (15 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=kochia22
+
+NOTE: PROC PRINT completed: 15 observations printed, 3 variables
+NOTE: PROC GLIMMIX data=kochia22
+
+NOTE: Using Python wrapper for PROC GLIMMIX
+NOTE: PROC GLIMMIX results written to: ./ods_output/glimmix_normal.spec.json
+NOTE: DATA kochia40
+
+NOTE: Processing inline DATALINES (15 lines)
+
+NOTE: Read 15 rows from DATALINES.
+NOTE: Wrote kochia40 (15 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=kochia40
+
+NOTE: PROC PRINT completed: 15 observations printed, 3 variables
+NOTE: PROC GLIMMIX data=kochia40
+
+NOTE: Using Python wrapper for PROC GLIMMIX
+NOTE: PROC GLIMMIX results written to: ./ods_output/glimmix_normal.spec.json
